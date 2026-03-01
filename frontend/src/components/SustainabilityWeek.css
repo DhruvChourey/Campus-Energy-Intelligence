@@ -1,0 +1,118 @@
+/* ── Section container ── */
+.sw-section {
+  max-width: 540px;
+  margin: 40px auto 40px 0;
+  padding: 28px 30px 22px 30px;
+  background: #0f1d32;
+  border: 1px solid #1a3050;
+  border-radius: 14px;
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  color: #c8d6e5;
+}
+
+/* ── Loading skeleton ── */
+.sw-skeleton {
+  height: 320px;
+  border-radius: 10px;
+  background: linear-gradient(110deg, #0f1d32 30%, #162a44 50%, #0f1d32 70%);
+  background-size: 200% 100%;
+  animation: sw-shimmer 1.6s ease-in-out infinite;
+}
+
+@keyframes sw-shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ── Header ── */
+.sw-header {
+  margin-bottom: 20px;
+  padding-left: 2px;
+}
+
+.sw-title {
+  font-size: 1.18rem;
+  font-weight: 640;
+  letter-spacing: -0.01em;
+  color: #e2e8f0;
+  margin: 0 0 6px 0;
+  line-height: 1.3;
+}
+
+.sw-insight {
+  font-size: 0.84rem;
+  color: #7b8fa6;
+  margin: 0;
+  line-height: 1.5;
+  font-weight: 420;
+}
+
+/* ── Chart wrapper ── */
+.sw-chart-wrap {
+  margin: 0 -6px;
+}
+
+/* ── Tooltip ── */
+.sw-tooltip {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 8px 12px;
+  background: #122240;
+  border: 1px solid #1a3050;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+.sw-tooltip-day {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #546a82;
+  font-weight: 600;
+}
+
+.sw-tooltip-val {
+  font-size: 0.92rem;
+  font-weight: 620;
+  color: #4fc3f7;
+}
+
+/* ── Footer stats ── */
+.sw-footer {
+  display: flex;
+  gap: 36px;
+  margin-top: 18px;
+  padding: 14px 2px 0 2px;
+  border-top: 1px solid #1a3050;
+}
+
+.sw-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.sw-stat-val {
+  font-size: 1.05rem;
+  font-weight: 640;
+  color: #4fc3f7;
+  line-height: 1.2;
+}
+
+.sw-stat-label {
+  font-size: 0.74rem;
+  color: #546a82;
+  font-weight: 460;
+  letter-spacing: 0.01em;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .sw-section {
+    margin: 24px 16px;
+    padding: 22px 18px 18px 18px;
+    max-width: 100%;
+  }
+}

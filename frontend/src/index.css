@@ -1,0 +1,34 @@
+:root {
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #c8d6e5;
+  background-color: #0a1628;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.app-shell {
+  padding: 40px 32px 64px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.app-divider {
+  border: none;
+  height: 1px;
+  background: #1e3a5f;
+  margin: 40px 0;
+}
